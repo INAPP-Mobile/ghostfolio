@@ -1,4 +1,4 @@
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/ghostfolio?utm_campaign=ghostfolio)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/ghostfolio-2?utm_campaign=ghostfolio)
 
 ![Ghostfolio dashboard — upstream screenshot](https://raw.githubusercontent.com/INAPP-Mobile/ghostfolio/main/assets/screenshot.png)
 
